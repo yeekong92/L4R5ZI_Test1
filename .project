@@ -29,4 +29,11 @@
 		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
 		<nature>org.eclipse.cdt.managedbuilder.core.ScannerConfigNature</nature>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>GK_Submodule</name>
+			<type>2</type>
+			<location>C:/Users/yeeko/STM32CubeIDE/workspace_1.18.0/L4R5ZI_Test1/GK_Submodule</location>
+		</link>
+	</linkedResources>
 </projectDescription>

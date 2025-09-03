@@ -4,13 +4,14 @@ Todo list
 Folder structure
 	Core
 	Drivers
-	Modules
-	Network
-	Platform
-	Security
-	Storage
-	Massage
-	Examples
+	GK_Submodule
+		Modules
+		Network
+		Platform
+		Security
+		Storage
+		Massage
+		Examples
 
 Documents
 	Project's report (.pdf & .txt)

@@ -1,3 +1,6 @@
 [submodule "gk_modules"]
 	path = gk_modules
 	url = https://github.com/yeekong92/gk_modules.git
+[submodule "GK_Submodule"]
+	path = GK_Submodule
+	url = https://github.com/yeekong92/GK_Submodule.git
